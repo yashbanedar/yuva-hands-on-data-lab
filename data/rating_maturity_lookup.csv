@@ -1,0 +1,15 @@
+rating_code,maturity_group,min_age_guide,rating_description
+TV-MA,Adults (17+/18+),18,Mature TV audience only
+NC-17,Adults (17+/18+),18,No one 17 and under admitted
+R,Adults (17+/18+),17,Restricted; under 17 requires adult
+TV-14,Teens (13+/14+),14,Parents strongly cautioned (14+)
+PG-13,Teens (13+/14+),13,Parents strongly cautioned (13+)
+TV-PG,Family / Parental,8,Parental guidance suggested
+PG,Family / Parental,8,Parental guidance suggested
+TV-G,Kids / All Ages,0,General TV audience
+G,Kids / All Ages,0,General movie audience
+TV-Y7,Kids / All Ages,7,Directed to older children (7+)
+TV-Y7-FV,Kids / All Ages,7,Older children — fantasy violence
+TV-Y,Kids / All Ages,0,All children
+NR,Unrated / Not Rated,-1,Not rated / unrated release
+UR,Unrated / Not Rated,-1,Unrated (standardized to NR)

@@ -1,0 +1,67 @@
+{
+  "env": {
+    "Python": "3.13.7",
+    "OS": "Windows 11",
+    "Pandas": "2.3.2",
+    "NumPy": "2.3.3",
+    "Matplotlib": "3.10.6",
+    "Seaborn": "0.13.2",
+    "SciPy": "1.16.2"
+  },
+  "raw_rows": 7787,
+  "raw_cols": 12,
+  "clean_rows": 7787,
+  "clean_cols": 29,
+  "movie_count": 5377,
+  "tv_count": 2410,
+  "movie_pct": 69.1,
+  "tv_pct": 30.9,
+  "unique_countries": 117,
+  "unique_genres": 42,
+  "release_year_min": 1925,
+  "release_year_max": 2021,
+  "date_added_min": "2008-01-01",
+  "date_added_max": "2021-01-16",
+  "raw_nulls": {
+    "director": 2389,
+    "cast": 718,
+    "country": 507,
+    "date_added": 10,
+    "rating": 7
+  },
+  "ws_fixed": 114,
+  "ur_standardized": 5,
+  "exact_dups": 0,
+  "dup_no_id": 0,
+  "dup_key": 0,
+  "movie_dur_mean": 99.31,
+  "movie_dur_median": 98.0,
+  "movie_dur_mode": 90,
+  "movie_dur_std": 28.53,
+  "movie_dur_iqr_bounds": [
+    44.0,
+    156.0
+  ],
+  "movie_dur_outliers": 337,
+  "tv_one_season_pct": 66.7,
+  "adults_share_pct": 45.3,
+  "us_total": 3297,
+  "india_total": 990,
+  "peak_year": 2019,
+  "peak_year_total": 2153,
+  "corr_year_duration": {
+    "r": -0.2049,
+    "p": "4.65e-52"
+  },
+  "corr_cast_duration": {
+    "r": 0.3416,
+    "p": "4.69e-147"
+  },
+  "ttest_recent_vs_older_dur": {
+    "mean_2015_plus": 94.84,
+    "mean_pre_2015": 107.69,
+    "t_stat": -15.38,
+    "p_value": "1.26e-51"
+  },
+  "median_added_lag_years": 1.0
+}

@@ -1,0 +1,8 @@
+Step,Category,Issue,Affected,Action
+1,Inconsistent Whitespace,Leading/trailing spaces (incl. 88 date_added rows & 1 title row),114,Stripped leading/trailing spaces and collapsed repeated internal spaces
+2,Incorrect Data Type,date_added stored as object/string instead of datetime,7777,Converted to datetime64[ns] (10 genuinely missing dates preserved as NaT)
+3,Missing Values,"Nulls in director (2,389), cast (718), country (507)",3614,Imputed with explicit sentinel labels ('Unknown Director/Cast/Country') to avoid fabricating data
+4,Missing Values,"Missing rating codes (7 rows; e.g., Little Lunch, Louis C.K. specials)",7,Assigned 'NR' (Not Rated) rather than mode 'TV-MA' to avoid mislabeling age suitability
+5,Inconsistent Labels,'UR' (Unrated) and 'NR' (Not Rated) represent the same semantic category,5,Standardized 'UR' entries to 'NR'
+6,Incorrect Data Type,duration mixes '90 min' (Movies) and '2 Seasons' (TV Shows) as text,7787,Extracted numeric duration_minutes (Movies) & num_seasons (TV Shows) + normalized unit
+7,Duplicate Audit,"Checked exact rows, excluding show_id, and (title, type, release_year)",0,Confirmed 0 duplicate catalog entries; deduplicated exploded lookup helpers
